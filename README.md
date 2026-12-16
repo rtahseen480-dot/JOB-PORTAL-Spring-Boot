@@ -112,7 +112,11 @@ The current project uses an in-memory Java collection (`ArrayList`) to manage jo
 
 ## 👨‍💻 Developer
 
+<<<<<<< HEAD
 **Tahseen Raza**
+=======
+**Md Tahseen Raza**
+>>>>>>> fce78fd (Add README and project documentation)
 
 GitHub: [rtahseen480-dot](https://github.com/rtahseen480-dot)
 
@@ -127,4 +131,8 @@ GitHub: [rtahseen480-dot](https://github.com/rtahseen480-dot)
 
 ---
 
+<<<<<<< HEAD
 ⭐ If you find this project useful, consider giving it a star!
+=======
+⭐ If you find this project useful, consider giving it a star!
+>>>>>>> fce78fd (Add README and project documentation)
